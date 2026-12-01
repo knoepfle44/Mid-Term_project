@@ -90,7 +90,7 @@ function escapeHtml(text) {
  * @param {"circle"|"square"} shape
  */
 function createMarkerIcon(color, shape) {
-  const SIZE = 10;                       // <- hier die Größe ändern
+  const SIZE = 8;                       // <- hier die Größe ändern
   const radius = shape === "circle" ? "50%" : "2px";
   return L.divIcon({
     className: "",
@@ -132,7 +132,8 @@ function createPointLayer(layerKey, geojson) {
   const icon = createMarkerIcon(cssColor(cssVar), shape);
 
   return L.geoJSON(geojson, {
-    pointToLayer: (feature, latlng) => L.marker(latlng, { icon }),
+    pointToLayer: (feature, latlng) =>
+  L.marker(latlng, { icon, zIndexOffset: LAYER_Z[layerKey] }),
     onEachFeature: (feature, layer) => {
       layer.bindPopup(buildPopup(layerKey, feature.properties || {}));
     }
@@ -225,3 +226,6 @@ const ready = loadAllData().then((data) => {
 });
 
 window.StoryMap = { map, layers, ready, setVisibleLayers, flyToView };
+
+// Draw order: higher value = drawn on top
+const LAYER_Z = { charging: 0, wifi: 500, bike: 1000 };

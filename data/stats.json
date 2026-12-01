@@ -1,0 +1,419 @@
+{
+  "districts": [
+    {
+      "district": 1,
+      "name": "1., Innere Stadt",
+      "area_km2": 2.87,
+      "wlan": {
+        "count": 39,
+        "per_km2": 13.59
+      },
+      "bike": {
+        "count": 1,
+        "per_km2": 0.35
+      },
+      "charging": {
+        "count": 31,
+        "per_km2": 10.8
+      }
+    },
+    {
+      "district": 2,
+      "name": "2., Leopoldstadt",
+      "area_km2": 19.24,
+      "wlan": {
+        "count": 10,
+        "per_km2": 0.52
+      },
+      "bike": {
+        "count": 5,
+        "per_km2": 0.26
+      },
+      "charging": {
+        "count": 50,
+        "per_km2": 2.6
+      }
+    },
+    {
+      "district": 3,
+      "name": "3., Landstraße",
+      "area_km2": 7.4,
+      "wlan": {
+        "count": 6,
+        "per_km2": 0.81
+      },
+      "bike": {
+        "count": 4,
+        "per_km2": 0.54
+      },
+      "charging": {
+        "count": 46,
+        "per_km2": 6.22
+      }
+    },
+    {
+      "district": 4,
+      "name": "4., Wieden",
+      "area_km2": 1.78,
+      "wlan": {
+        "count": 5,
+        "per_km2": 2.81
+      },
+      "bike": {
+        "count": 1,
+        "per_km2": 0.56
+      },
+      "charging": {
+        "count": 15,
+        "per_km2": 8.43
+      }
+    },
+    {
+      "district": 5,
+      "name": "5., Margareten",
+      "area_km2": 2.01,
+      "wlan": {
+        "count": 5,
+        "per_km2": 2.49
+      },
+      "bike": {
+        "count": 1,
+        "per_km2": 0.5
+      },
+      "charging": {
+        "count": 15,
+        "per_km2": 7.46
+      }
+    },
+    {
+      "district": 6,
+      "name": "6., Mariahilf",
+      "area_km2": 1.46,
+      "wlan": {
+        "count": 8,
+        "per_km2": 5.48
+      },
+      "bike": {
+        "count": 1,
+        "per_km2": 0.68
+      },
+      "charging": {
+        "count": 17,
+        "per_km2": 11.64
+      }
+    },
+    {
+      "district": 7,
+      "name": "7., Neubau",
+      "area_km2": 1.61,
+      "wlan": {
+        "count": 11,
+        "per_km2": 6.83
+      },
+      "bike": {
+        "count": 3,
+        "per_km2": 1.86
+      },
+      "charging": {
+        "count": 17,
+        "per_km2": 10.56
+      }
+    },
+    {
+      "district": 8,
+      "name": "8., Josefstadt",
+      "area_km2": 1.09,
+      "wlan": {
+        "count": 2,
+        "per_km2": 1.83
+      },
+      "bike": {
+        "count": 3,
+        "per_km2": 2.75
+      },
+      "charging": {
+        "count": 11,
+        "per_km2": 10.09
+      }
+    },
+    {
+      "district": 9,
+      "name": "9., Alsergrund",
+      "area_km2": 2.97,
+      "wlan": {
+        "count": 8,
+        "per_km2": 2.69
+      },
+      "bike": {
+        "count": 3,
+        "per_km2": 1.01
+      },
+      "charging": {
+        "count": 31,
+        "per_km2": 10.44
+      }
+    },
+    {
+      "district": 10,
+      "name": "10., Favoriten",
+      "area_km2": 31.82,
+      "wlan": {
+        "count": 9,
+        "per_km2": 0.28
+      },
+      "bike": {
+        "count": 6,
+        "per_km2": 0.19
+      },
+      "charging": {
+        "count": 48,
+        "per_km2": 1.51
+      }
+    },
+    {
+      "district": 11,
+      "name": "11., Simmering",
+      "area_km2": 23.26,
+      "wlan": {
+        "count": 1,
+        "per_km2": 0.04
+      },
+      "bike": {
+        "count": 0,
+        "per_km2": 0.0
+      },
+      "charging": {
+        "count": 27,
+        "per_km2": 1.16
+      }
+    },
+    {
+      "district": 12,
+      "name": "12., Meidling",
+      "area_km2": 8.11,
+      "wlan": {
+        "count": 8,
+        "per_km2": 0.99
+      },
+      "bike": {
+        "count": 2,
+        "per_km2": 0.25
+      },
+      "charging": {
+        "count": 25,
+        "per_km2": 3.08
+      }
+    },
+    {
+      "district": 13,
+      "name": "13., Hietzing",
+      "area_km2": 37.71,
+      "wlan": {
+        "count": 1,
+        "per_km2": 0.03
+      },
+      "bike": {
+        "count": 0,
+        "per_km2": 0.0
+      },
+      "charging": {
+        "count": 25,
+        "per_km2": 0.66
+      }
+    },
+    {
+      "district": 14,
+      "name": "14., Penzing",
+      "area_km2": 33.76,
+      "wlan": {
+        "count": 6,
+        "per_km2": 0.18
+      },
+      "bike": {
+        "count": 2,
+        "per_km2": 0.06
+      },
+      "charging": {
+        "count": 33,
+        "per_km2": 0.98
+      }
+    },
+    {
+      "district": 15,
+      "name": "15., Rudolfsheim-Fünfhaus",
+      "area_km2": 3.92,
+      "wlan": {
+        "count": 9,
+        "per_km2": 2.3
+      },
+      "bike": {
+        "count": 2,
+        "per_km2": 0.51
+      },
+      "charging": {
+        "count": 23,
+        "per_km2": 5.87
+      }
+    },
+    {
+      "district": 16,
+      "name": "16., Ottakring",
+      "area_km2": 8.67,
+      "wlan": {
+        "count": 11,
+        "per_km2": 1.27
+      },
+      "bike": {
+        "count": 3,
+        "per_km2": 0.35
+      },
+      "charging": {
+        "count": 29,
+        "per_km2": 3.34
+      }
+    },
+    {
+      "district": 17,
+      "name": "17., Hernals",
+      "area_km2": 11.4,
+      "wlan": {
+        "count": 8,
+        "per_km2": 0.7
+      },
+      "bike": {
+        "count": 0,
+        "per_km2": 0.0
+      },
+      "charging": {
+        "count": 27,
+        "per_km2": 2.37
+      }
+    },
+    {
+      "district": 18,
+      "name": "18., Währing",
+      "area_km2": 6.35,
+      "wlan": {
+        "count": 8,
+        "per_km2": 1.26
+      },
+      "bike": {
+        "count": 3,
+        "per_km2": 0.47
+      },
+      "charging": {
+        "count": 23,
+        "per_km2": 3.62
+      }
+    },
+    {
+      "district": 19,
+      "name": "19., Döbling",
+      "area_km2": 24.94,
+      "wlan": {
+        "count": 5,
+        "per_km2": 0.2
+      },
+      "bike": {
+        "count": 1,
+        "per_km2": 0.04
+      },
+      "charging": {
+        "count": 35,
+        "per_km2": 1.4
+      }
+    },
+    {
+      "district": 20,
+      "name": "20., Brigittenau",
+      "area_km2": 5.71,
+      "wlan": {
+        "count": 5,
+        "per_km2": 0.88
+      },
+      "bike": {
+        "count": 0,
+        "per_km2": 0.0
+      },
+      "charging": {
+        "count": 23,
+        "per_km2": 4.03
+      }
+    },
+    {
+      "district": 21,
+      "name": "21., Floridsdorf",
+      "area_km2": 44.44,
+      "wlan": {
+        "count": 33,
+        "per_km2": 0.74
+      },
+      "bike": {
+        "count": 2,
+        "per_km2": 0.05
+      },
+      "charging": {
+        "count": 47,
+        "per_km2": 1.06
+      }
+    },
+    {
+      "district": 22,
+      "name": "22., Donaustadt",
+      "area_km2": 102.3,
+      "wlan": {
+        "count": 30,
+        "per_km2": 0.29
+      },
+      "bike": {
+        "count": 5,
+        "per_km2": 0.05
+      },
+      "charging": {
+        "count": 87,
+        "per_km2": 0.85
+      }
+    },
+    {
+      "district": 23,
+      "name": "23., Liesing",
+      "area_km2": 32.06,
+      "wlan": {
+        "count": 5,
+        "per_km2": 0.16
+      },
+      "bike": {
+        "count": 1,
+        "per_km2": 0.03
+      },
+      "charging": {
+        "count": 26,
+        "per_km2": 0.81
+      }
+    }
+  ],
+  "summary": {
+    "wlan": {
+      "total": 233,
+      "inner_1_9": 94,
+      "outer_10_23": 139,
+      "inner_share_pct": 40.3,
+      "outside_vienna": 0
+    },
+    "bike": {
+      "total": 49,
+      "inner_1_9": 22,
+      "outer_10_23": 27,
+      "inner_share_pct": 44.9,
+      "outside_vienna": 0
+    },
+    "charging": {
+      "total": 711,
+      "inner_1_9": 233,
+      "outer_10_23": 478,
+      "inner_share_pct": 32.8,
+      "outside_vienna": 0
+    },
+    "inner_area_share_pct": 9.7
+  }
+}
