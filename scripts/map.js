@@ -39,6 +39,9 @@ const LAYER_LABELS = {
   charging: "EV charging station"
 };
 
+// Draw order: higher value = drawn on top
+const LAYER_Z = { charging: 0, wifi: 500, bike: 1000 };
+
 
 /* --------------------------------------------------------------------------
    2. MAP SETUP (basemap, constraints, scale)
@@ -103,17 +106,19 @@ function createMarkerIcon(color, shape) {
   });
 }
 
-/**
- * Builds the popup HTML for one point.
- * Expected GeoJSON properties: name, address, district, note (all optional).
- */
-function buildPopup(layerKey, properties) {
-  const { name, address, district, note } = properties;
-  let html = `<h3>${escapeHtml(name || LAYER_LABELS[layerKey])}</h3>`;
-  html += `<p><strong>${escapeHtml(LAYER_LABELS[layerKey])}</strong></p>`;
-  if (address)  html += `<p>${escapeHtml(address)}</p>`;
-  if (district) html += `<p>District: ${escapeHtml(String(district))}</p>`;
-  if (note)     html += `<p><em>${escapeHtml(note)}</em></p>`;
+// Each dataset names its columns differently, so we say which ones to show
+const POPUP_FIELDS = {
+  wifi:     { name: "NAME",        address: "ADRESSE" },
+  bike:     { name: "BEZEICHNUNG", address: "ADRESSE" },
+  charging: { name: "DESIGNATION", address: "ADDRESS" }
+};
+
+// Builds the little text box that opens when you click a point
+function buildPopup(layerKey, props) {
+  const fields = POPUP_FIELDS[layerKey];
+  let html = `<h3>${escapeHtml(props[fields.name] || LAYER_LABELS[layerKey])}</h3>`;
+  html += `<p><strong>${LAYER_LABELS[layerKey]}</strong></p>`;
+  if (props[fields.address]) html += `<p>${escapeHtml(props[fields.address])}</p>`;
   return html;
 }
 
@@ -227,5 +232,3 @@ const ready = loadAllData().then((data) => {
 
 window.StoryMap = { map, layers, ready, setVisibleLayers, flyToView };
 
-// Draw order: higher value = drawn on top
-const LAYER_Z = { charging: 0, wifi: 500, bike: 1000 };
