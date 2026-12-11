@@ -38,7 +38,8 @@ const LAYER_LABELS = {
   bike: "Bike-sharing station",
   charging: "EV charging station"
 };
-
+// Draw order: higher value = drawn on top
+const LAYER_Z = { charging: 0, wifi: 500, bike: 1000 };
 
 /* --------------------------------------------------------------------------
    2. MAP SETUP (basemap, constraints, scale)
@@ -103,12 +104,13 @@ function createMarkerIcon(color, shape) {
   });
 }
 
-/**
- * Builds the popup HTML for one point.
- * Expected GeoJSON properties: name, address, district, note (all optional).
- */
+
 function buildPopup(layerKey, properties) {
-  const { name, address, district, note } = properties;
+  const name     = properties.NAME;       // adjust to the field name in your data
+  const address  = properties.ADDRESS;
+  const district = properties.DISTRICT;
+  const note     = properties.NOTE;
+
   let html = `<h3>${escapeHtml(name || LAYER_LABELS[layerKey])}</h3>`;
   html += `<p><strong>${escapeHtml(LAYER_LABELS[layerKey])}</strong></p>`;
   if (address)  html += `<p>${escapeHtml(address)}</p>`;
@@ -227,5 +229,3 @@ const ready = loadAllData().then((data) => {
 
 window.StoryMap = { map, layers, ready, setVisibleLayers, flyToView };
 
-// Draw order: higher value = drawn on top
-const LAYER_Z = { charging: 0, wifi: 500, bike: 1000 };

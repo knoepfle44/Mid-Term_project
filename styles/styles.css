@@ -258,7 +258,7 @@ a {
 /* Desaturate the basemap tiles so our data points stand out.
    The filter only affects the tile layer, not markers or popups. */
 .leaflet-tile-pane {
-  filter: grayscale(60%) contrast(0.9) brightness(1.05);
+  filter: grayscale(0%) contrast(0.9) brightness(1.05);
 }
 
 /* --------------------------------------------------------------------------
