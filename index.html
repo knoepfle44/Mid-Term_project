@@ -3,33 +3,35 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Where is the Smart City?</title>
+  <title>Where is the Smart City? – Story Map Vienna</title>
   <meta name="description" content="Interactive story map on the distribution of digital infrastructure (Wi-Fi, bike sharing, charging stations) in Vienna.">
 
+  <!-- Leaflet (mapping library) via CDN -->
   <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
 
+  <!-- Our own stylesheet (layout, colors, visual hierarchy) -->
   <link rel="stylesheet" href="styles/styles.css">
 </head>
 <body>
 
-  <!--1. Header -->
-  
+  <!-- ================================================================
+       HEADER: title and subtitle (top level of the visual hierarchy)
+       ================================================================ -->
   <header id="site-header">
     <h1>Where is the Smart City?</h1>
     <p class="subtitle">Distribution of digital infrastructure in Vienna's public space</p>
   </header>
 
-  <!-- 2. Main map and story  -->
-
+  <!-- ================================================================
+       MAIN AREA: map (fixed) + story (scrolls)
+       ================================================================ -->
   <main id="layout">
 
-    <!-- 2.1.1 MAP: filled with Leaflet by js/map.js -->
-
+    <!-- MAP: filled with Leaflet by js/map.js -->
     <div id="map-container">
       <div id="map" role="application" aria-label="Interactive map of Vienna"></div>
 
-      <!-- 2.1.2 INTERACTIVE LEGEND: checkboxes toggle layers on/off (js/map.js) -->
-
+      <!-- INTERACTIVE LEGEND: checkboxes toggle layers on/off (js/map.js) -->
       <aside id="legend" aria-label="Map legend">
         <h2>Legend</h2>
         <label class="legend-item">
@@ -59,8 +61,7 @@
          data-chapter = ID that js/story.js links to the chapter configuration. -->
     <div id="story">
 
-      <!-- 2.2.1 Chapter 1: Introduction -->
-
+      <!-- Chapter 1: Introduction -->
       <section class="chapter" id="intro" data-chapter="intro">
         <h2>The Promised City</h2>
         <p>
@@ -74,17 +75,22 @@
         </p>
       </section>
 
-      <!-- 2.2.2 Chapter 2: Free Wi-Fi -->
-
+      <!-- Chapter 2: Free Wi-Fi -->
       <section class="chapter" id="wifi" data-chapter="wifi">
         <h2>Free Wi-Fi</h2>
         <p>
-          Where is public Wi-Fi available? What stands out in its distribution?
+          Vienna has 233 free Wi-Fi locations, and 40.3% sit inside the inner
+          districts (1-9). Those inner districts cover just 9.7% of Vienna's area.
+        </p>
+        <p>
+          Density is highest in the center, led by 1., Innere Stadt (13.59 per km²),
+          7., Neubau (6.83 per km²), and 6., Mariahilf (5.48 per km²). Outer districts
+          like 11., Simmering (0.04 per km²) and 13., Hietzing (0.03 per km²) have
+          much lower density.
         </p>
       </section>
 
-      <!-- 2.2.3 Chapter 3: Bike sharing -->
-
+      <!-- Chapter 3: Bike sharing -->
       <section class="chapter" id="bike" data-chapter="bike">
         <h2>CargoBike Sharing</h2>
         <p>
@@ -99,8 +105,7 @@
         </p>
       </section>
 
-      <!--2.2.4 Chapter 4: Charging stations -->
-
+      <!-- Chapter 4: Charging stations -->
       <section class="chapter" id="charging" data-chapter="charging">
         <h2>EV Charging Stations</h2>
         <p>
@@ -117,12 +122,23 @@
       </section>
 
       <!-- Chapter 5: Critical conclusion -->
-<section class="chapter" id="conclusion" data-chapter="conclusion">
-  <h2>Critical Conclusion</h2>
-  <p>
-    ...Text ...
-  </p>
-</section>
+      <section class="chapter" id="conclusion" data-chapter="conclusion">
+        <h2>Critical Conclusion</h2>
+        <p>
+          Putting all three layers on top of each other shows spatial inequality. Inner
+          districts have high infrastructure density in a small area. Many outer
+          districts have far fewer points per km² and uneven coverage across services.
+        </p>
+        <p>
+          Differences in funding priorities, land use, street layout, and travel
+          demand shape why some areas get more infrastructure than others. Income,
+          housing, and demographic differences across neighborhoods can
+          also shape who uses these services or gets left out. Important to note however,
+          is that the data does not include income / demographic info, and open point data
+          does not show if stations work, if chargers are free,
+          or who is excluded by cost, distance, or not owning a car.
+        </p>
+      </section>
 
     </div>
   </main>
@@ -130,7 +146,7 @@
   <!-- ================================================================
        FOOTER: source attribution (required by the assignment)
        ================================================================ -->
-  <footer id="sources">
+      <footer id="sources">
     <h2>Sources</h2>
     <ul>
       <li>Map tiles: © <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a> contributors</li>
@@ -144,12 +160,13 @@
     </p>
   </footer>
 
-  <!--3.2 Fallback in case JavaScript is disabled -->
-
+  <!-- Fallback in case JavaScript is disabled -->
   <noscript>This story map requires JavaScript.</noscript>
 
-  <!-- 4 Add SCRIPTS: 1. Leaflet  2. data.js (load data)  3. map.js (map)  4. story.js (scroll logic)-->
-
+  <!-- ================================================================
+       SCRIPTS: order matters!
+       1. Leaflet  2. data.js (load data)  3. map.js (map)  4. story.js (scroll logic)
+       ================================================================ -->
   <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
   <script src="scripts/data.js"></script>
   <script src="scripts/map.js"></script>
